@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stüssy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="body2">
+
+   
+
+     <header>
+          <a href="./index.html"><img src="./logo.png" alt="" width="120px"></a>
+        <nav>
+            <a href="./index.html">Главное</a>
+            <a href="./katalog.html">Каталог</a>
+            <a href="./about.html">О нас</a>
+            <a href="./partners.html">Наши партнёры</a>
+
+        </nav>
+               <button class="btn1"><a href="./registration.html">Зарегистрироваться</a></button>
+
+         <div class="header-icons">
+            <div class="icon">❤<span class="badge" id="favCount">2</span></div>
+            <div class="icon">🛒<span class="badge" id="cartCount">0</span></div>
+    </header>
+    <h1 class="nn">Каталог</h1>
+
+    <section class="clothes">
+              <!-- T-SHIRTS SECTION  -->
+        <h2>ФУТБОЛКИ</h2>
+        <div class="products">
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./t-shirt1.png" alt="" >
+                <div class="product-name">Stüssy  Cherries Tee White T-shirt</div>
+                <div class="price-box">
+                    <span class="price">70$</span>
+                    <span class="old-price">90$ ₸</span>
+                </div>
+                <div class="rating">⭐ 4.7</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)" style="color: red;">❤</button>
+                <img src="./t-shirt2.png" alt="">
+                <div class="product-name">Stüssy Basic Tee Black T-shirt</div>
+                <div class="price-box">
+                    <span class="price">65$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./t-shirt3.png" alt="EarPods">
+                <div class="product-name">Stüssy Rollers Dark-blue T-shirt</div>
+                <div class="price-box">
+                    <span class="price">80$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./t-shirt4.png" alt="BYZ S852I">
+                <div class="product-name">Stüssy Landin Black T-shirt</div>
+                <div class="price-box">
+                    <span class="price">75$</span>
+                   
+                </div>
+                <div class="rating">⭐ 4.7</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./t-shirt5.png" alt="EarPods">
+                <div class="product-name">Stüssy Pink Quartz Tee Dark-blue T-shirt</div>
+                <div class="price-box">
+                    <span class="price">85$</span>
+                     <span class="old-price">95$ ₸</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./t-shirt6.png" alt="EarPods">
+                <div class="product-name">Victoria Tee Khaki Tees Stüssy Europe T-shirt</div>
+                <div class="price-box">
+                    <span class="price">75$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+          <!-- HOODIES SECTION  -->
+        <h2>ТОЛСТОВКИ</h2 >
+        <div class="products">
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./hood1.png" alt="BYZ S852I" >
+                <div class="product-name">Stüssy IST Venus Zip Ash Heather Hoodie</div>
+                <div class="price-box">
+                    <span class="price">150$</span>
+                   
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)" style="color: red;">❤</button>
+                <img src="./favorite.png" alt="">
+                <div class="product-name">Stüssy Stock Sweather Black Hoodie</div>
+                <div class="price-box">
+                    <span class="price">165$</span>
+                    
+                </div>
+                <div class="rating">⭐ 4.9</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./hood2.png" alt="EarPods">
+                <div class="product-name">Stüssy Cherries Tee Black Hoodie</div>
+                <div class="price-box">
+                    <span class="price">150$</span>
+                     <span class="old-price">170$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./hood3.png" alt="BYZ S852I">
+                <div class="product-name">Stüssy Fuzzy Dice Black Hoodie</div>
+                <div class="price-box">
+                    <span class="price">155$</span>
+                   
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./hood4.png" alt="EarPods">
+                <div class="product-name">Stüssy Stock Sweather Pink Hoodie</div>
+                <div class="price-box">
+                    <span class="price">160$</span>
+                     <span class="old-price">180$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./hood5.png" alt="EarPods">
+                <div class="product-name">Stüssy Young Moderns Crew Black Hoodie</div>
+                <div class="price-box">
+                    <span class="price">175$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+        </div>
+
+
+
+
+
+
+        
+          <!--Pants-shorts SECTION  -->
+        <h2>ШТАНЫ и ШОРТЫ</h2 >
+        <div class="products">
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./tro1.png" alt="BYZ S852I" >
+                <div class="product-name">Nike x Stussy NRG ZR Fleecer Pants Dark-Grey Heather Pants</div>
+                <div class="price-box">
+                    <span class="price">90$</span>
+                   
+                </div>
+                <div class="rating">⭐ 4.6</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)" style="color: red;">❤</button>
+                <img src="./tro2.png" alt="">
+                <div class="product-name">Stussy Minus Two Y2K MVP Black Pants</div>
+                <div class="price-box">
+                    <span class="price">85$</span>
+                    <span class="old-price">100$</span>
+                </div>
+                <div class="rating">⭐ 4.9</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./tro3.png" alt="EarPods">
+                <div class="product-name">Stussy Big Ol' Jean Reaitree Edge 'Snow' Pants</div>
+                <div class="price-box">
+                    <span class="price">70$</span>
+                     
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./tro4.png" alt="BYZ S852I">
+                <div class="product-name">Stussy Jeans Black</div>
+                <div class="price-box">
+                    <span class="price">75$</span>
+                   
+                </div>
+                <div class="rating">⭐ 4.8</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./tro5.png" alt="EarPods">
+                <div class="product-name">Stussy Mesh Short Sport Black Short</div>
+                <div class="price-box">
+                    <span class="price">65$</span>
+                    
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+
+            <div class="product-card">
+                <button class="fav-btn" onclick="toggleFavorite(this)">🤍</button>
+                <img src="./tro6.png" alt="EarPods">
+                <div class="product-name">Stussy Basic Water Short   Haki </div>
+                <div class="price-box">
+                    <span class="price">60$</span>
+                     <span class="old-price">75$</span>
+                </div>
+                <div class="rating">⭐ 4.5</div>
+                <button class="buy-btn" onclick="addToCart()">
+                    <span>Добавить в корзину</span>
+                </button>
+                 <button class="dis" onclick="removeFromCart()">Отменить</button>
+            </div>
+        </div>
+        
+        
+    </section>
+
+
+
+
+    <footer>
+    <div class="contacts">
+        <h2>Наши контакты:</h2>
+        <p>0556437364548</p>
+        <p>0556733624356</p>
+        <p>5567978978674</p>
+        <h2>instagramm</h2>
+        <a href="https://www.instagram.com/stussy?igsh=MXM5Zzc4c2J0aDR2YQ=="><img src="./instagram (1).png" alt="" width="25px" height="25px"></a>
+    </div>
+
+    <div>
+        <h2>Каталог:</h2>
+        <p>Футболки</p>
+        <p>Толстовки</p>
+        <p>Штаны</p>
+    </div>
+    
+    <div class="infa">
+    <h2>Информация:</h2>
+    <a href="./about.html"><p>О нас</p></a>
+   <a href="./katalog.html"> <p>О каталоге</p></a>
+    <a href="about.html"><p>Об истории бренда</p></a>
+    <a href="./partners.html"><p>О наших партнёрах</p></a>
+    </div>
+
+     <div class="last">
+        <img src="./copyright.png" alt="" width="25px" height="25px">
+        <h3>2025</h3>
+     </div>
+   </footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
